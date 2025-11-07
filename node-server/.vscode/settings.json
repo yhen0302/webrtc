@@ -1,0 +1,25 @@
+{
+  // 保存时自动格式化代码
+  "editor.formatOnSave": true,
+  // eslint配置项，保存时自动修复错误
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit"
+  },
+  // 让vetur使用vs自带的js格式化工具，以便在函数前面加个空格
+  "javascript.format.semicolons": "remove",
+  "javascript.format.insertSpaceBeforeFunctionParenthesis": true,
+  // 指定 *.js 文件的格式化工具为vscode自带
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  // 默认使用prettier格式化支持的文件
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.eol": "\r\n",
+  "[typescript]": {
+    "editor.defaultFormatter": "vscode.typescript-language-features"
+  },
+  "liveServer.settings.port": 8081,
+  "liveServer.settings.NoBrowser": true,
+  "liveServer.settings.CustomBrowser": "chrome",
+  "liveServer.settings.host": "127.0.0.1"
+}
